@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body{
+     background-color: bisque;
+     text-align: center;
+     margin-top: 80px;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+    h1{
+       transition: all 0.3s ease;
+    }
+    button{
+        background-color: rgb(45, 183, 183);
+        
+        border: solid;
+        border-radius: 5px;
+        padding: 10px 20px;
+        transition: 0.3s;
+        font-size: 16px;
+        margin: 10px;
+    }
+    .alert{
+        color:rgb(3, 43, 30) ;
+        background:rgb(133, 234, 234) ;
+        padding:10px;
+        border-radius: 8px;
+        width: 60%;
+    }
+    </style>
+    
+</head>
+<body>
+    <header>
+        <h1 id="heading">Welcome!</h1>
+        <p>Hello</p>
+
+    </header>
+    <p>Hello How Are You!</p>
+    <hr>
+    <div>
+        <button onclick="step1()">Create a Div</button>
+        <button onclick="step2()">Change Heading</button>
+        <button onclick="step3()">Update Pharagraph</button>
+    </div>
+    <script>
+        function step1() {
+        let div = document.createElement("div");
+        div.id="pharagraph";
+        div.className = "alert";
+        div.innerHTML = "<p>🤩 Congrats! You have created a div.</p>";
+        div.style.backgroundColor="cyan"
+        document.body.append(div);
+
+        }
+        function step2() {
+            let heading = document.getElementById("heading")
+            heading.innerHTML="😄"
+            div.style.Color="yellow"
+        }
+        function step3(){
+            document.querySelector('header p').innerHTML="<Strong>Good Job!</Strong>";
+            document.querySelector('header p').Style.color = "blue";
+        }
+    </script>
+</body>
+</html>
